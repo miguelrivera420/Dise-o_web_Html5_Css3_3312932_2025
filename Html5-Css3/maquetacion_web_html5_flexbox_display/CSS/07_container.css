@@ -1,0 +1,146 @@
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: white;
+}
+
+.featurette {
+    display: flex;
+    align-items: center;
+    border: 1px solid #c8e0f0;
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 750px;
+    width: 90%;
+    gap: 30px;
+    background: #f8fbff;
+    margin: 30px auto;
+}
+
+.featurette-content {
+    flex: 1;
+}
+
+.featurette-content h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.text-highlight {
+    color: #339af0;
+}
+
+.featurette-content p {
+    font-size: 0.85rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.featurette-image {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+
+.pricing-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.pricing-header {
+    margin-bottom: 30px;
+}
+
+.pricing-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.pricing-header p {
+    font-size: 0.9rem;
+    color: #666;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    width: 200px;
+    padding: 30px 20px;
+    background: white;
+}
+
+.card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+
+.card-featured {
+    background: #5a6472;
+    border: none;
+}
+
+.card-featured h3 {
+    color: white;
+}
+
+.card-featured h2 {
+    color: white;
+}
+
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: #339af0;
+    color: white;
+    border: none;
+}
+
+.btn-primary {
+    background: #339af0;
+    color: white;
+    border: none;
+}
+
+.btn:hover {
+    background: #228be6;
+}
